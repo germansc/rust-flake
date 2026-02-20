@@ -1,0 +1,25 @@
+# Rust outputs
+/target
+
+# Nix stuff
+result
+result-*
+
+# Rust
+/target
+
+# Logs
+*.log
+*.log.*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
