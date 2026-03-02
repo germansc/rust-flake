@@ -13,6 +13,7 @@ result-*
 *.log.*
 
 # Environment
+.direnv
 .env
 .env.*
 !.env.example
